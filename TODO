@@ -1,0 +1,3 @@
+python add_word.py -f "shrub" -e "shrub" -r "кустарник"
+python add_word.py -f "bush" -r "куст"
+python add_word.py --french "arbuste" --english "shrub" --russian "кустарник"
